@@ -11,6 +11,7 @@
         <a href="<%= item.href %>" class="nav-link <%= (request && request.path === item.href) ? 'active' : '' %>"><%= item.label %></a>
       <% }) %>
     </nav>
+    <div class="nav-backdrop" hidden></div>
   </div>
 </header>
 
