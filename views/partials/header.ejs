@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/"><%= site.title %></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav id="primary-nav" class="nav" role="navigation">
+      <% site.nav.forEach(function(item){ %>
+        <a href="<%= item.href %>" class="nav-link <%= (request && request.path === item.href) ? 'active' : '' %>"><%= item.label %></a>
+      <% }) %>
+    </nav>
+  </div>
+</header>
+
+

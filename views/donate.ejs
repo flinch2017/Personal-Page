@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= pageTitle %> • <%= site.title %></title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include('partials/header', { request }) %>
+    <main class="container">
+      <h1>Support My Work</h1>
+      <p class="muted"><%= donate.message %></p>
+      <div class="grid donate-grid">
+        <% donate.links.forEach(function(l){ %>
+          <article class="card">
+            <h3><%= l.name %></h3>
+            <p><%= l.description %></p>
+            <a class="button" href="<%= l.href %>" target="_blank" rel="noopener">Donate</a>
+          </article>
+        <% }) %>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
+
+

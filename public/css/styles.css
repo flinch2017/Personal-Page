@@ -1,0 +1,36 @@
+:root { --bg:#0b0c10; --panel:#111317; --text:#e6e6e6; --muted:#a7a7a7; --acc:#6ae3ff; }
+*{ box-sizing:border-box; }
+body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; background:var(--bg); color:var(--text); }
+.container{ width:min(1100px, 92%); margin-inline:auto; }
+.site-header{ position:sticky; top:0; backdrop-filter:saturate(140%) blur(6px); background:#0b0c10cc; border-bottom:1px solid #1b1d23; z-index:10; }
+.site-header .container{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; }
+.brand{ color:var(--text); text-decoration:none; font-weight:700; letter-spacing:.3px; }
+.menu-toggle{ display:none; width:40px; height:40px; background:none; border:0; padding:6px; margin-left:auto; cursor:pointer; }
+.menu-toggle .bar{ display:block; height:2px; background:var(--text); margin:6px 4px; border-radius:2px; }
+.nav-link{ color:var(--muted); text-decoration:none; margin-left:18px; padding:6px 10px; border-radius:8px; }
+.nav-link:hover{ color:var(--text); background:#1b1d23; }
+.nav-link.active{ color:#111317; background:var(--acc); }
+.hero{ padding:72px 0 48px; text-align:left; }
+.hero h1{ font-size:clamp(32px,6vw,56px); margin:0 0 10px; }
+.tagline{ color:var(--muted); font-size:clamp(16px,2.4vw,20px); }
+.cta{ margin-top:24px; display:flex; gap:12px; }
+.button{ display:inline-block; padding:10px 14px; border-radius:10px; background:var(--acc); color:#111317; text-decoration:none; font-weight:600; }
+.button-secondary{ background:#1b1d23; color:var(--text); }
+.grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px,1fr)); gap:16px; padding:20px 0 60px; }
+.card{ background:#111317; border:1px solid #1b1d23; border-radius:14px; padding:16px; }
+.site-footer{ border-top:1px solid #1b1d23; padding:24px 0; color:var(--muted); }
+.muted{ color:var(--muted); }
+.donate-grid .card h3{ margin-top:0; }
+
+/* Responsive */
+@media (max-width: 760px) {
+  .site-header .container{ padding:10px 0; }
+  .menu-toggle{ display:inline-block; }
+  .nav{ position:absolute; left:0; right:0; top:56px; background:#0b0c10f2; border-bottom:1px solid #1b1d23; display:none; flex-direction:column; padding:10px 4%; }
+  .nav.open{ display:flex; }
+  .nav-link{ margin:6px 0; padding:10px 12px; }
+  .hero{ padding:44px 0 28px; text-align:left; }
+  .cta{ flex-direction:column; align-items:flex-start; }
+}
+
+

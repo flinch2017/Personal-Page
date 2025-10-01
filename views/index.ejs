@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= pageTitle %> • <%= site.title %></title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include('partials/header', { request }) %>
+    <main class="container">
+      <section class="hero">
+        <h1><%= site.title %></h1>
+        <p class="tagline"><%= site.tagline %></p>
+        <div class="cta">
+          <a class="button" href="/projects">View Projects</a>
+          <a class="button button-secondary" href="/about">About Me</a>
+        </div>
+      </section>
+    </main>
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+  </body>
+  </html>
+
+

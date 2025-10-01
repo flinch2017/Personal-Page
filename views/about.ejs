@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= pageTitle %> • <%= site.title %></title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include('partials/header', { request }) %>
+    <main class="container">
+      <h1>About</h1>
+      <p>Hello! I'm <strong><%= site.title %></strong>. This is a short bio area where you can introduce yourself, your background, and what you love to create.</p>
+      <p>Use this space to add your skills, tools, or a brief timeline.</p>
+    </main>
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
+
+

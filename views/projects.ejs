@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= pageTitle %> • <%= site.title %></title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <%- include('partials/header', { request }) %>
+    <main class="container">
+      <h1>Projects</h1>
+      <div class="grid">
+        <% projects.forEach(function(p){ %>
+          <article class="card">
+            <h3><%= p.title %></h3>
+            <p><%= p.description %></p>
+            <a class="button" href="<%= p.link %>">Learn more</a>
+          </article>
+        <% }) %>
+      </div>
+    </main>
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
+
+
